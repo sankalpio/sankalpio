@@ -25,7 +25,7 @@ Building practical software, strengthening engineering fundamentals, and sharing
 </div>
 
 <div align="center">
-<a href="https://test-portfolio-beta-blush.vercel.app/" title="Portfolio"><img src="https://img.shields.io/badge/Portfolio-242424?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://sankalpio.vercel.app/" title="Portfolio"><img src="https://img.shields.io/badge/Portfolio-242424?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://medium.com/@sankalpio" title="Medium"><img src="https://img.shields.io/badge/Medium-242424?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
 <a href="https://substack.com/@sankalpio" title="Substack"><img src="https://img.shields.io/badge/Substack-242424?style=flat-square&logo=substack&logoColor=white" alt="Substack" /></a>
 <a href="https://x.com/sankalpio" title="X"><img src="https://img.shields.io/badge/X-242424?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
